@@ -1,6 +1,6 @@
 name: macro
 base: core26
-version: '2026.12.10.0'
+version: '2026.12.10.2'
 title: Macro
 icon: snap/gui/macro.png
 summary: A shared workspace for email, chat, documents, tasks and AI agents

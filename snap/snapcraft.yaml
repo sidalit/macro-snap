@@ -5,12 +5,29 @@ title: Macro
 icon: snap/gui/macro.png
 summary: A shared workspace for email, chat, documents, tasks and AI agents
 description: |
-  Bring email, team chat, collaborative documents, tasks, calls and AI
-  agents into one connected workspace. Search and link information across
-  your team, with a desktop interface connected to Macro's hosted services.
+  Macro brings email, team chat, collaborative documents, tasks, calls and AI
+  agents into one connected workspace. Search and link information across your
+  team, with a desktop interface connected to Macro's hosted services.
 
-  This snap supports hosted agents. Running coding agents on this computer
-  is unavailable under strict confinement.
+  **Requirements**
+
+  You need a Macro account.
+
+  **Getting started**
+
+  Open Macro from your application menu, sign in through your browser and
+  allow it to reopen Macro.
+
+  **Access**
+
+  Macro can open files in your home directory. Hosted agents work, but coding
+  agents on this computer cannot be used. To speak in calls, run:
+
+     sudo snap connect macro:audio-record
+
+  To use your camera in calls, run:
+
+     sudo snap connect macro:camera
 license: AGPL-3.0-only
 grade: stable
 confinement: strict

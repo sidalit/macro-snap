@@ -109,6 +109,8 @@ parts:
     override-pull: |
       craftctl default
       patch -p1 < "$CRAFT_PROJECT_DIR/snap/local/strict-desktop.patch"
+      # Run the WASM and desktop builds without Macro's mj telemetry wrapper.
+      sed -Ei 's/mj --name web-build-(tauri|[a-z-]+-wasm) (--[a-z-]+ [^ ]+ )*-- //' apps/web/justfile
       # snapd delivers updates, so the bundle updater commands are built only
       # with auto_apply_update. Unlike a patch, this survives new neighbouring
       # commands, and it fails if upstream renames any of the three.
